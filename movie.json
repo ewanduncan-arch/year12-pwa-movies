@@ -1,0 +1,137 @@
+[
+    {
+        "Movie_id": 1,
+        "Name": "Up",
+        "Release_date": "29/5/2009",
+        "Budget": "$175 million",
+        "Box_office_gross": "$735.1 million",
+        "Marketing_cost": "$150 million",
+        "Director_id": 1
+    },
+    {
+        "Movie_id": 2,
+        "Name": "Moana",
+        "Release_date": "26/12/2016",
+        "Budget": "$250 million",
+        "Box_office_gross": "$323.8 million",
+        "Marketing_cost": "$105 million",
+        "Director_id": 2
+    },
+    {
+        "Movie_id": 3,
+        "Name": "Scary movie",
+        "Release_date": "31/8/2000",
+        "Budget": "$19 million",
+        "Box_office_gross": "$278 million",
+        "Marketing_cost": "$30-35 million",
+        "Director_id": 4
+    },
+    {
+        "Movie_id": 4,
+        "Name": "The Lion King",
+        "Release_date": "24/6/1994",
+        "Budget": "$45 million",
+        "Box_office_gross": "$979 million",
+        "Marketing_cost": "$20-25 million",
+        "Director_id": 5
+    },
+    {
+        "Movie_id": 5,
+        "Name": "Toy Story",
+        "Release_date": "22/11/1995",
+        "Budget": "$30 million",
+        "Box_office_gross": "$401.2 million",
+        "Marketing_cost": "$30-40 million",
+        "Director_id": 7
+    },
+    {
+        "Movie_id": 6,
+        "Name": "Monsters, Inc.",
+        "Release_date": "2/11/1999",
+        "Budget": "$115 million",
+        "Box_office_gross": "$528.8 million",
+        "Marketing_cost": "$50 million",
+        "Director_id": 1
+    },
+    {
+        "Movie_id": 7,
+        "Name": "The Good Dinosaur",
+        "Release_date": "25/11/2015",
+        "Budget": "$175-200 million",
+        "Box_office_gross": "$332.2 million",
+        "Marketing_cost": "$150 million",
+        "Director_id": 8
+    },
+    {
+        "Movie_id": 8,
+        "Name": "Iron man",
+        "Release_date": "2/5/2008",
+        "Budget": "$140 million",
+        "Box_office_gross": "$585.8 million",
+        "Marketing_cost": "$50-75 million",
+        "Director_id": 9
+    },
+    {
+        "Movie_id": 9,
+        "Name": "Captain America",
+        "Release_date": "22/7/2011",
+        "Budget": "$140 million",
+        "Box_office_gross": "$370 million",
+        "Marketing_cost": "$50-70 million",
+        "Director_id": 17
+    },
+    {
+        "Movie_id": 10,
+        "Name": "The Avengers",
+        "Release_date": "4/5/2012",
+        "Budget": "$220 million",
+        "Box_office_gross": "$1.519 billion",
+        "Marketing_cost": "$100 million",
+        "Director_id": 10
+    },
+    {
+        "Movie_id": 11,
+        "Name": "Avengers: Endgame",
+        "Release_date": "26/4/2019",
+        "Budget": "$356-400 million",
+        "Box_office_gross": "$2.94 billion",
+        "Marketing_cost": "$150-200+ million",
+        "Director_id": 11
+    },
+    {
+        "Movie_id": 12,
+        "Name": "Paddington",
+        "Release_date": "16/1/2015",
+        "Budget": "$55 million",
+        "Box_office_gross": "$326.1 million",
+        "Marketing_cost": "N/A",
+        "Director_id": 13
+    },
+    {
+        "Movie_id": 13,
+        "Name": "Kiki's Delivery Service",
+        "Release_date": "29/7/1989",
+        "Budget": "$6.9 million",
+        "Box_office_gross": "$41.8 million",
+        "Marketing_cost": "$8.6 million",
+        "Director_id": 14
+    },
+    {
+        "Movie_id": 14,
+        "Name": "Ratatouille",
+        "Release_date": "29/6/2007",
+        "Budget": "$150 million",
+        "Box_office_gross": "$633.7-626.5 million",
+        "Marketing_cost": "$50 million",
+        "Director_id": 15
+    },
+    {
+        "Movie_id": 15,
+        "Name": "Toy Story 5",
+        "Release_date": "19/6/2026",
+        "Budget": "$250 million",
+        "Box_office_gross": "$1.149 billion",
+        "Marketing_cost": "$100-150 million",
+        "Director_id": 16
+    }
+]

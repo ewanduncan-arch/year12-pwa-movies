@@ -2,7 +2,25 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>Movies</title>
-    <link rel="stylesheet" href="style.css" />
+    <title>Movie Catalogue</title>
+    <link rel="stylesheet" href="/static/css/style.css" />
   </head>
+  <body>
+    <h1>Movies</h1>
+    <input
+      id="search"
+      type="search"
+      placeholder="Search by title, year, or director"
+    />
+    <div class="add">
+      <input id="Name" placeholder="Title" />
+      <input id="Release_date" type="number" placeholder="Year" />
+      <input id="Budget" placeholder="Budget" />
+      <button id="addBtn">Add</button>
+    </div>
+
+    <ul id="list"></ul>
+
+    <script src="app.js"></script>
+  </body>
 </html>
