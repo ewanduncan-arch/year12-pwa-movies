@@ -6,7 +6,7 @@
         "Budget": "$175 million",
         "Box_office_gross": "$735.1 million",
         "Marketing_cost": "$150 million",
-        "Director_id": 1
+        "Directors_id": 1
     },
     {
         "Movie_id": 2,
@@ -15,7 +15,7 @@
         "Budget": "$250 million",
         "Box_office_gross": "$323.8 million",
         "Marketing_cost": "$105 million",
-        "Director_id": 2
+        "Directors_id": 2
     },
     {
         "Movie_id": 3,
@@ -24,7 +24,7 @@
         "Budget": "$19 million",
         "Box_office_gross": "$278 million",
         "Marketing_cost": "$30-35 million",
-        "Director_id": 4
+        "Directors_id": 4
     },
     {
         "Movie_id": 4,
@@ -33,7 +33,7 @@
         "Budget": "$45 million",
         "Box_office_gross": "$979 million",
         "Marketing_cost": "$20-25 million",
-        "Director_id": 5
+        "Directors_id": 5
     },
     {
         "Movie_id": 5,
@@ -42,7 +42,7 @@
         "Budget": "$30 million",
         "Box_office_gross": "$401.2 million",
         "Marketing_cost": "$30-40 million",
-        "Director_id": 7
+        "Directors_id": 7
     },
     {
         "Movie_id": 6,
@@ -51,7 +51,7 @@
         "Budget": "$115 million",
         "Box_office_gross": "$528.8 million",
         "Marketing_cost": "$50 million",
-        "Director_id": 1
+        "Directors_id": 1
     },
     {
         "Movie_id": 7,
@@ -60,7 +60,7 @@
         "Budget": "$175-200 million",
         "Box_office_gross": "$332.2 million",
         "Marketing_cost": "$150 million",
-        "Director_id": 8
+        "Directors_id": 8
     },
     {
         "Movie_id": 8,
@@ -69,7 +69,7 @@
         "Budget": "$140 million",
         "Box_office_gross": "$585.8 million",
         "Marketing_cost": "$50-75 million",
-        "Director_id": 9
+        "Directors_id": 9
     },
     {
         "Movie_id": 9,
@@ -78,7 +78,7 @@
         "Budget": "$140 million",
         "Box_office_gross": "$370 million",
         "Marketing_cost": "$50-70 million",
-        "Director_id": 17
+        "Directors_id": 17
     },
     {
         "Movie_id": 10,
@@ -87,7 +87,7 @@
         "Budget": "$220 million",
         "Box_office_gross": "$1.519 billion",
         "Marketing_cost": "$100 million",
-        "Director_id": 10
+        "Directors_id": 10
     },
     {
         "Movie_id": 11,
@@ -96,7 +96,7 @@
         "Budget": "$356-400 million",
         "Box_office_gross": "$2.94 billion",
         "Marketing_cost": "$150-200+ million",
-        "Director_id": 11
+        "Directors_id": 11
     },
     {
         "Movie_id": 12,
@@ -105,7 +105,7 @@
         "Budget": "$55 million",
         "Box_office_gross": "$326.1 million",
         "Marketing_cost": "N/A",
-        "Director_id": 13
+        "Directors_id": 13
     },
     {
         "Movie_id": 13,
@@ -114,7 +114,7 @@
         "Budget": "$6.9 million",
         "Box_office_gross": "$41.8 million",
         "Marketing_cost": "$8.6 million",
-        "Director_id": 14
+        "Directors_id": 14
     },
     {
         "Movie_id": 14,
@@ -123,7 +123,7 @@
         "Budget": "$150 million",
         "Box_office_gross": "$633.7-626.5 million",
         "Marketing_cost": "$50 million",
-        "Director_id": 15
+        "Directors_id": 15
     },
     {
         "Movie_id": 15,
@@ -132,6 +132,6 @@
         "Budget": "$250 million",
         "Box_office_gross": "$1.149 billion",
         "Marketing_cost": "$100-150 million",
-        "Director_id": 16
+        "Directors_id": 16
     }
 ]

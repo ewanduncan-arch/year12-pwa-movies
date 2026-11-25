@@ -14,10 +14,10 @@ cursor.execute("""
         Movies.Budget,
         Movies.Box_office_gross,
         Movies.Marketing_cost,
-        Movies.Director_id AS Director_id
+        Movies.Director_id AS Directors_id
     FROM Movies
     LEFT JOIN Directors
-    ON Movies.Director_id = Directors.Director_id
+    ON Movies.Director_id = Directors.Directors_id
 """)
 
 movies = [dict(row) for row in cursor.fetchall()]
