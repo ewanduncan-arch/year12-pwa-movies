@@ -9,18 +9,19 @@
     <h1>List of Movies</h1>
     <input
       id="search"
-      type="search"
-      placeholder="Search by title, year, or director"
+      type="text"
+      placeholder="Search by title, release date, or producer"
     />
-    <div class="add">
-      <input id="Name" placeholder="Title" />
-      <input id="Release_date" type="number" placeholder="Year" />
-      <input id="Budget" placeholder="Budget" />
-      <button id="addBtn">Add</button>
-    </div>
-
+    <select id="searchBy">
+      <option value="all">All</option>
+      <option value="title">Title</option>
+      <option value="year">Year</option>
+      <option value="producer">Producer</option>
+      <option value="budget">Budget</option>
+    </select>
+    <button id="searchBtn">Search</button>
     <ul id="list"></ul>
 
-    <script src="app.js"></script>
+    <script src="/static/apps.js"></script>
   </body>
 </html>

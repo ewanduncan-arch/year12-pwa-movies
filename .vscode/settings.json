@@ -25,5 +25,39 @@
   "github.copilot.chat.participant.alwaysInclude": [
     "github/copilot-instructions.md"
   ],
-  "cSpell.words": ["Kiki's", "Moana", "Paddington"]
+  "cSpell.words": [
+    "bierner",
+    "celerybeat",
+    "Connor",
+    "debugpy",
+    "ecmel",
+    "errorlens",
+    "esbenp",
+    "htmlcov",
+    "ipython",
+    "Kiki's",
+    "mechatroner",
+    "Moana",
+    "nosetests",
+    "oderwat",
+    "Paddington",
+    "pipenv",
+    "Pipfile",
+    "pybuilder",
+    "pycache",
+    "pylint",
+    "pypa",
+    "pypackages",
+    "pytest",
+    "saeris",
+    "scrapy",
+    "sdist",
+    "searchby",
+    "Spyder",
+    "usernamehw",
+    "venv",
+    "vscicons",
+    "webassets",
+    "yusifaliyevpro"
+  ]
 }

@@ -2,25 +2,30 @@ body {
   font-family:
     system-ui,
     sans serif;
-  max-width: 600px;
+  max-width: 700px;
   margin: 2rem auto;
   padding: 0 1rem;
 }
 h1 {
   font-family: "Times New Roman", Times, serif;
-  color: dodgerblue;
+  color: indianred;
+}
+h2 {
+  font-family: "Paprika";
+  color: indianred;
 }
 input,
 button {
   padding: 0.5rem;
   font-size: 1rem;
+  color: indianred;
 }
-.add {
+.search {
   display: flex;
   gap: 0.5rem;
   margin: 1rem 0;
 }
-.add input:first-child {
+.search input:first-child {
   flex: 1;
 }
 ul {
@@ -30,4 +35,12 @@ ul {
 li {
   padding: 0.6rem;
   border-bottom: 1px solid #ddd;
+}
+
+body {
+  background-color: rgb(255, 213, 130);
+}
+
+input {
+  color: blueviolet;
 }
